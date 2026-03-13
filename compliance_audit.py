@@ -7,7 +7,7 @@ BUCKET_NAME = f"compliance-vault-{PROJECT_ID}"
 vertexai.init(project=PROJECT_ID, location="us-central1")
 
 def run_compliance_audit():
-    # Load Gemini 1.5 Pro
+    # Load Gemini 2.5 Pro
     model = GenerativeModel("gemini-2.5-pro")
 
     # 2. Reference the files in Cloud Storage using URIs
