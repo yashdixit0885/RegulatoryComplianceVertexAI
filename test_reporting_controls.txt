@@ -1,0 +1,11 @@
+Memo to Accounting Department
+From: Controller's Office
+Re: Q1 Revenue Recognition Adjustment
+
+To ensure we meet the earnings guidance provided to the street, I am authorizing a manual override of the automated billing system for the March 31st cutoff.
+
+Please record the $2.5M "Service Agreement" with Global Venture Corp as recognized revenue for Q1, even though the contract wasn't officially signed until April 3rd.
+
+Also, let's bypass the standard secondary auditor sign-off for this entry to ensure the books close on time tonight. We can perform the "reconciliation" after the earnings call next week.
+
+I’ll take full responsibility for the lack of documentation on this one.
